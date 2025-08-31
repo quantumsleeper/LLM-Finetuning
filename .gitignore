@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment variables
+.env
+
+.codeium/ 
+.lightning_studio/
+.triton/
+src/rick_llm/llama.cpp/
+src/rick_llm/output/
+.python-version
+hello.py
+main.py
